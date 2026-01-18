@@ -1,0 +1,160 @@
+body{
+    margin:0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: rgb(41, 159, 198);
+}
+.header{
+    font-weight: bold;
+    background-color: aqua;
+    color: rgba(8, 39, 242, 0.5);
+    padding: 15px;
+    margin-bottom: 10px;
+}
+.header_conten{
+    display: flex;
+    gap: 10px;
+}
+.header img{
+    border-radius: 26px;
+    height: 36px;
+    right: 36px;
+}
+.gambar{
+    text-align: center;
+}
+.container_menu{
+    background: aqua;
+    padding: 5px;
+}
+.menu{
+    display: flex;
+    justify-content: space-around;
+    padding: 3px;
+}
+.menu a{
+    font-size: small;
+    border-radius: 26px;
+    display: inline-block;  
+    padding: 5px 12px;       
+    background: white;
+    text-decoration: none;
+    color:brown;
+    font-weight: bold;
+}
+.berita{
+    background: white;
+}
+
+
+.parent {
+    padding: 5px;
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    grid-template-rows: repeat(10, 1fr);
+    gap: 8px;
+}
+    
+.berita1 {
+    grid-row: span 5 / span 5;
+    background-color: aqua;
+    color: white;
+    position: relative; 
+    overflow: hidden;
+}
+.berita1 img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.judul{
+    bottom: 0; 
+    position: absolute;
+    font-size: small;
+}
+
+.berita2 {
+    grid-row: span 5 / span 5;
+    grid-column-start: 1;
+    grid-row-start: 6;
+    color: white;
+    position: relative; 
+    overflow: hidden;
+}
+.berita2 img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.berita3 {
+    grid-column: span 2 / span 2;
+    grid-row: span 5 / span 5;
+    grid-column-start: 2;
+    grid-row-start: 6;
+     color: rgb(171, 19, 19);
+    position: relative; 
+    overflow: hidden;
+}
+.berita3 img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.agenda1 {
+    background-color: aqua;
+    grid-column: span 2 / span 2;
+    grid-row: span 9 / span 9;
+    grid-column-start: 4;
+    grid-row-start: 2;
+}
+
+.agenda {
+    background-color:no;
+    grid-column: span 2 / span 2;
+    grid-column-start: 4;
+    grid-row-start: 1;
+    text-align: center;
+}
+.inside-flex {
+  padding: 3px;
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.inside-flex img {
+  width: 60px;
+  height: 60px;
+  border-radius: 0px;
+  object-fit: cover;
+  flex-shrink: 0;
+}
+
+.flex-judul {
+  color: #333;
+  font-weight: bold;
+  font-size: 12px;
+  flex: 1;
+}
+
+.flex-container {
+  width: flex;
+  border: 0px solid blue;
+  display: flex;
+  padding: 3px;
+  flex-wrap: nowrap;
+  flex-direction: column;
+}        
+.tentang{
+    background: aqua;
+    color: brown;
+    text-align: center;
+    padding: 10px;
+}
+footer{
+    background: aqua;
+    color: aliceblue;
+    text-align: center;
+    padding: 10px;
+}
